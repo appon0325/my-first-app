@@ -1,0 +1,7 @@
+*{box-sizing:border-box}
+body{margin:0;display:flex;align-items:center;justify-content:center;height:100vh;background:#0f1724;color:#fff;font-family:system-ui,-apple-system,Segoe UI,Roboto,'Hiragino Kaku Gothic ProN',Meiryo,Arial}
+canvas{background:linear-gradient(#86d0ff,#bfe6ff);border-radius:6px;box-shadow:0 8px 30px rgba(2,6,23,.6)}
+#ui{position:fixed;left:12px;top:12px;font-size:14px;opacity:.9}
+.score{position:fixed;right:12px;top:12px;font-size:16px;font-weight:700}
+/* simple responsive */
+@media (max-width:900px){canvas{width:100%;height:auto;max-width:900px}}
